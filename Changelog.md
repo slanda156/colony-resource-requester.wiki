@@ -1,7 +1,5 @@
 # Version 0.1.0 - Initial Release
 
-**Release Date:** 21.08.2024
-
 ## Overview
 This is the initial release of RCC. It lays the foundation for future development and introduces the basic functionality of the program.
 
