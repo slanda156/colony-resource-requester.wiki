@@ -8,11 +8,11 @@ Currently the only features are the displaing of the current requests of the col
 ## Installation
 Just download the instalation script from pastebin 
 
-`pastebin get CCPD5tYp install`
+`pastebin get CCPD5tYp install.lua`
 
 and run it
 
-`install`
+`install.lua`
 
 ## Getting Started
 After installation the computer will restart and run the program.
