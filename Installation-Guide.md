@@ -2,8 +2,8 @@
 
 ## Requirements
 
-The program is desingt and tested for Minecraft 1.20.1,
-other verions may work
+The program is designed and tested for Minecraft 1.20.1,
+other versions may work
 
 These Mods are required:
 * CC: Tweaked
@@ -12,11 +12,11 @@ These Mods are required:
 * Minecolonies
 
 
-## Befor installing
+## Before installing
 
 You'll need:
 * A Advanced Computer
-* At leaset 9 Advanced Monitors
+* At least 9 Advanced Monitors
 * Either an AE2 Bridge or a RS Bridge
 * A Colony Integrator
 * A Chest or other block with CC support with an Inventory
@@ -24,18 +24,18 @@ You'll need:
 
 The only placement requirements are:
 * The Colony Integrator must be inside a colony (If its not the Program will tell you it)
-* The Monitor must atleaset be 3x3 (I remoned only going for 3x4)
+* The Monitor must at least be 3x3 (I recommend only going for 3x4)
 
-Everythin else can be either placed directly beside the computer or connected with a modem and cable.
+Everything else can be either placed directly beside the computer or connected with a modem and cable.
 
-The vannila chest can be connected from the bottom with the modem.
+The vanilla chest can be connected from the bottom with the modem.
 
-I recomend using Dimensional storage for ease of transportation.
+I recommend using Dimensional storage for ease of transportation.
 The other Dim Chest should be in the warehouse and connected with a hopper (or similar) with the warehouse block.
 
 ## Installation Steps
 
-The prefared way of installing this program is using the installer
+The preferred way of installing this program is using the installer
 
 
 ### Using the installer
@@ -46,7 +46,7 @@ Using pastebin:
 
 `pastebin get pastebin get CCPD5tYp install.lua`
 
-Using wget & this reposotory:
+Using wget & this repository:
 
 `wget https://raw.githubusercontent.com/slanda156/colony-resource-requester/main/install.lua install.lua`
 
@@ -57,13 +57,11 @@ After downloading the installer run it with:
 
 ### Manual installation
 
-When manual installing you need to download these files:
+When manually installing you need to download these files:
 * `startup.lua`
 * `logging.json`
 * `src/logging.lua`
 * `src/widgets.lua`
-
-After downloading you can configure the logging json, if needed
 
 To run, just reboot the computer.
 
@@ -78,5 +76,5 @@ Updating won't be possible for Major version changes
 
 ## After Installation
 
-After the installation you can configer the program in the `startup.lua` and the logging configurations in the `loggin.json`.
+After the installation you can configer the program in the `startup.lua` and the logging configurations in the `logging.json`.
 
