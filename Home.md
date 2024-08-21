@@ -14,7 +14,7 @@ and run it
 
 `install`
 
-## Getting Startet
+## Getting Started
 After installation the computer will restart and run the program.
 You will start with the requests tab and the automatic requests enabled.
 
