@@ -20,4 +20,10 @@ You will start with the requests tab and the automatic requests enabled.
 
 ## This wiki
 
-[Home](https://github.com/slanda156/colony-resource-requester/wiki)
+[Home](https://github.com/slanda156/colony-resource-requester/wiki#welcome-to-the-crr-wiki)
+[Installation Guide](https://github.com/slanda156/colony-resource-requester/wiki#installation-guide)
+[User Guide](https://github.com/slanda156/colony-resource-requester/wiki#user-guide)
+[Tutorials](https://github.com/slanda156/colony-resource-requester/wiki#tutorials)
+[Changelog](https://github.com/slanda156/colony-resource-requester/wiki#changelog)
+[License](https://github.com/slanda156/colony-resource-requester/wiki#license)
+[Contact and Support](https://github.com/slanda156/colony-resource-requester/wiki#contact-and-support)
