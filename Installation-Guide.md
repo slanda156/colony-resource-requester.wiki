@@ -1,6 +1,4 @@
-# Installation Guide
-
-## Requirements
+# Requirements
 
 The program is designed and tested for Minecraft 1.20.1,
 other versions may work
@@ -12,7 +10,7 @@ These Mods are required:
 * Minecolonies
 
 
-## Before installing
+# Before installing
 
 You'll need:
 * A Advanced Computer
@@ -33,12 +31,12 @@ The vanilla chest can be connected from the bottom with the modem.
 I recommend using Dimensional storage for ease of transportation.
 The other Dim Chest should be in the warehouse and connected with a hopper (or similar) with the warehouse block.
 
-## Installation Steps
+# Installation Steps
 
 The preferred way of installing this program is using the installer
 
 
-### Using the installer
+## Using the installer
 
 You can download the installer either from pastebin or this reposotory
 
@@ -55,7 +53,7 @@ After downloading the installer run it with:
 `install.lua`
 
 
-### Manual installation
+## Manual installation
 
 When manually installing you need to download these files:
 * `startup.lua`
@@ -65,7 +63,7 @@ When manually installing you need to download these files:
 
 To run, just reboot the computer.
 
-## Updating
+# Updating
 
 To update either use the installation script as shown above or download all .lua files.
 
@@ -74,7 +72,7 @@ The config files are preserved when using the installer.
 Updating won't be possible for Major version changes
 
 
-## After Installation
+# After Installation
 
 After the installation you can configer the program in the `startup.lua` and the logging configurations in the `logging.json`.
 
