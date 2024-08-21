@@ -1,3 +1,1 @@
-# User Guide
-
-This page is still WIP
+This page is stil WIP
