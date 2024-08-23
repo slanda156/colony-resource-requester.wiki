@@ -30,7 +30,7 @@ Everything else can be either placed directly beside the computer or connected w
 
 The vanilla chest can be connected from the bottom with the modem.
 
-> ⚠️ **Important:** ⚠️
+⚠️ **Important:** ⚠️
 
 > If you connect the Inventory Block with modems, the Bridge must also connected with a modem to the same network.
 
