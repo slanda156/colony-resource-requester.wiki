@@ -14,8 +14,8 @@ These Mods are required:
 
 You'll need:
 
-* A Advanced Computer
-* At least 9 Advanced Monitors
+* An Advanced Computer
+* At least 6 Advanced Monitors
 * Either an AE2 Bridge or a RS Bridge
 * A Colony Integrator
 * A Chest or other block with CC support with an Inventory
@@ -23,15 +23,19 @@ You'll need:
 
 The only placement requirements are:
 
-* The Colony Integrator must be inside a colony (If its not the Program will tell you it)
-* The Monitor must at least be 3x3 (I recommend only going for 3x4)
+* The Colony Integrator must be inside a colony (If not, there will be an ERROR)
+* The Monitor must at least be 3x2 (I recommend only going for 3x3)
 
 Everything else can be either placed directly beside the computer or connected with a modem and cable.
 
 The vanilla chest can be connected from the bottom with the modem.
 
-I recommend using Dimensional storage for ease of transportation.
-The other Dim Chest should be in the warehouse and connected with a hopper (or similar) with the warehouse block.
+> ⚠️ **Important:** ⚠️
+> If you connect the Inventory Block with modems, the Bridge must also connected with a modem to the same network.
+
+I recommend using the mod DimStorage for ease of transportation.
+The First Dimensional Chest can be placed directly on the computer or connected with network cable and modems.
+The second Dimensional Chest should be in the warehouse and connected with a hopper (or similar) with the warehouse block.
 
 # Installation Steps
 
@@ -43,7 +47,7 @@ You can download the installer either from pastebin or this reposotory
 
 Using pastebin:
 
-`pastebin get pastebin get CCPD5tYp install.lua`
+`pastebin get CCPD5tYp install.lua`
 
 Using wget & this repository:
 
@@ -61,16 +65,15 @@ When manually installing you need to download these files:
 * `logging.json`
 * `src/logging.lua`
 * `src/widgets.lua`
+* `src/function.lua`
 
-To run, just reboot the computer.
+To run, just reboot the computer or `startup.lua`.
 
 # Updating
 
 To update either use the installation script as shown above or download all .lua files.
 
 The config files are preserved when using the installer.
-
-Updating won't be possible for Major version changes
 
 # After Installation
 
