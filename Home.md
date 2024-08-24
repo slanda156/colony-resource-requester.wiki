@@ -10,11 +10,15 @@ Currently the only features are the displaying of the current requests of the co
 
 Just download the installation script from pastebin
 
-`pastebin get CCPD5tYp install.lua`
+``` shell
+pastebin get CCPD5tYp install.lua
+```
 
 and run it
 
-`install.lua`
+```shell
+install
+```
 
 ## Getting Started
 
