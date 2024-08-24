@@ -77,4 +77,4 @@ The config files are preserved when using the installer.
 
 # After Installation
 
-After the installation you can configer the program in the `startup.lua` and the logging configurations in the `logging.json`.
+After the installation you can configer the program in `config.json` and the logging configurations in the `logging.json`.
