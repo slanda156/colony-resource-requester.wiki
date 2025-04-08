@@ -10,13 +10,17 @@ Currently the only features are the displaying of the current requests of the co
 
 Just download the installation script from pastebin
 
-`pastebin get CCPD5tYp install.lua`
+``` shell
+pastebin get CCPD5tYp install.lua
+```
 
-and run it
+and run
 
-`install.lua`
+```shell
+install -y
+```
 
 ## Getting Started
 
 After installation the computer will restart and run the program.
-You will start with the requests tab and the automatic requests enabled.
+You will start in the requests tab and with automatic requests enabled.

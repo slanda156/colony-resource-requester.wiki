@@ -48,15 +48,21 @@ You can download the installer either from pastebin or this reposotory
 
 Using pastebin:
 
-`pastebin get CCPD5tYp install.lua`
+``` shell
+pastebin get CCPD5tYp install.lua
+```
 
 Using wget & this repository:
 
-`wget https://raw.githubusercontent.com/slanda156/colony-resource-requester/main/install.lua install.lua`
+``` shell
+wget https://raw.githubusercontent.com/slanda156/colony-resource-requester/main/install.lua install.lua
+```
 
 After downloading the installer run it with:
 
-`install.lua`
+``` shell
+install.lua
+```
 
 ## Manual installation
 
@@ -68,7 +74,7 @@ When manually installing you need to download these files:
 * `src/widgets.lua`
 * `src/function.lua`
 
-To run, just reboot the computer or `startup.lua`.
+To run, just reboot the computer or run `startup.lua`.
 
 # Updating
 
