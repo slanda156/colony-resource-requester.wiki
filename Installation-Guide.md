@@ -69,10 +69,10 @@ install.lua
 When manually installing you need to download these files:
 
 * `startup.lua`
-* `logging.json`
 * `src/logging.lua`
 * `src/widgets.lua`
 * `src/function.lua`
+* `src/validation.lua`
 
 To run, just reboot the computer or run `startup.lua`.
 
