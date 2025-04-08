@@ -4,6 +4,8 @@
 - **Mobile Overview**: Develop a pocket computer program to access colony stats on the go.
 - **Convert Config**: Convert the config from previous versions to the newest version.
 
+Check out the [Roadmap](https://github.com/users/slanda156/projects/2) for the latest updates.
+
 # Known Issues
 
 - **Long Item Names**: Long item names or large numbers may break the formatting in the display.
