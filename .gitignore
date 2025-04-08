@@ -27,3 +27,5 @@
 
 # Ignore markdownlint config file
 .markdownlint.json
+# Ignore the TODO file
+TODO
