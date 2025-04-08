@@ -29,3 +29,5 @@
 .markdownlint.json
 # Ignore the TODO file
 TODO
+# Ignore all pdf files
+*.pdf
