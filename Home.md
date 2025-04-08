@@ -20,7 +20,5 @@ and run
 install -y
 ```
 
-## Getting Started
-
 After installation the computer will restart and run the program.
 You will start in the requests tab and with automatic requests enabled.
