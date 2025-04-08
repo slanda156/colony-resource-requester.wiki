@@ -2,6 +2,7 @@
 
 - **Extended Filtering**: Add more filtering options for item requests.
 - **Mobile Overview**: Develop a pocket computer program to access colony stats on the go.
+- **Convert Config**: Convert the config from previous versions to the newest version.
 
 # Known Issues
 
