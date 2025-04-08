@@ -1,4 +1,17 @@
-# Version 0.3.0 - Colony Overview Update
+# Future Plans
+
+- **Extended Filtering**: Add more filtering options for item requests.
+- **Mobile Overview**: Develop a pocket computer program to access colony stats on the go.
+
+# Known Issues
+
+- **Long Item Names**: Long item names or large numbers may break the formatting in the display.
+
+# Feedback
+
+Your feedback is essential to improving RCC. Please report any issues or suggestions through [Issues](https://github.com/slanda156/colony-resource-requester/issues).
+
+# 0.3.0 - Colony Overview Update
 
 ## Overview
 
@@ -14,7 +27,7 @@ This update introduces new tabs to provide detailed information about various as
 - **Stats**: Summarizes the colony's overall statistics.
 - **Filtering**: Adds the ability to filter allowed buildings for requests.
 
-# Version 0.2.0 - Installer Update
+# 0.2.0 - Installer Update
 
 ## Overview
 
@@ -24,7 +37,7 @@ This update focuses on the Installer, along with general quality-of-life improve
 
 - **Improved Installer**: The installer has been significantly enhanced, including updates to the installer itself and the option to choose the desired branch.
 
-# Version 0.1.0 - Initial Release
+# 0.1.0 - Initial Release
 
 ## Overview
 
@@ -33,16 +46,3 @@ This is the initial release of RCC. It lays the foundation for future developmen
 ## Key Features
 
 - **Basic Functionality**: The program performs its primary function, requesting resources from a ME/RS System to a colony.
-
-# Future Plans
-
-- **Extended Filtering**: Add more filtering options for item requests.
-- **Mobile Overview**: Develop a pocket computer program to access colony stats on the go.
-
-# Known Issues
-
-- **Long Item Names**: Long item names or large numbers may break the formatting in the display.
-
-# Feedback
-
-Your feedback is essential to improving RCC. Please report any issues or suggestions through [Issues](https://github.com/slanda156/colony-resource-requester/issues).
