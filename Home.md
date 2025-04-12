@@ -1,6 +1,8 @@
 # Welcome to the CRR wiki
 
-This was a resource requester for the Minecraft mod Minecolonies. Now it's a whole managing program in the making. You will be able see important stats of your colony or see current material requests that will be automatically made and sent to the colony.
+This was a resource requester for the Minecraft mod Minecolonies. Now it's a whole managing program in the making. You will be able see important statistics of your colony or see current material requests that will be automatically made and sent to the colony.
+
+<img src="images/overview.png" alt="Overview" width="600"/>
 
 ## Features
 
