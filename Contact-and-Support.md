@@ -23,7 +23,7 @@ For general questions or discussions about RCC, you can use the Discussions tab.
 
 # Contact the Developer
 
-If you need to reach out directly, you can contact the developer:
+If you need to reach out directly, you can contact me:
 
 - **Email**: [christoph.heil156@gmail.com](mailto:christoph.heil156@gmail.com)
 
