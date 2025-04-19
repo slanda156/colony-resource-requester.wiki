@@ -1,6 +1,8 @@
 # Welcome to the CRR wiki
 
-This was a resource requester for the Minecraft mod Minecolonies. Now it's a whole managing program in the making. You will be able see important stats of your colony or see current material requests that will be automatically made and sent to the colony.
+This was a resource requester for the Minecraft mod Minecolonies. Now it's a whole managing program in the making. You will be able see important statistics of your colony or see current material requests that will be automatically made and sent to the colony.
+
+<img src="images/overview.png" alt="Overview" width="600"/>
 
 ## Features
 
@@ -10,13 +12,15 @@ Currently the only features are the displaying of the current requests of the co
 
 Just download the installation script from pastebin
 
-`pastebin get CCPD5tYp install.lua`
+``` shell
+pastebin get CCPD5tYp install.lua
+```
 
-and run it
+and run
 
-`install.lua`
-
-## Getting Started
+```shell
+install -y
+```
 
 After installation the computer will restart and run the program.
-You will start with the requests tab and the automatic requests enabled.
+You will start in the requests tab and with automatic requests enabled.
