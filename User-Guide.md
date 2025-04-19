@@ -66,7 +66,7 @@ In the table you can see the following information:
 - **No**: The number of the work order in the colony
 - **Type**: The type of the work order
 - **Building**: The building where the work order is
-- **Work Order**: The type of the work order #ToDo Figure out what the type and what work order type is
+- **Work Order**: The type of the work order
 - **P**: The priority of the work order
 
 <img src="images/workOrders.png" alt="Work Order Tab" width="600"/>
@@ -77,7 +77,7 @@ In the citizens tab you can see the current citizens in the colony.
 The tab is divided into two groups:
 - **Children**: The children in the colony
 - **Adults**: The adults in the colony
-In each line you can see the sex, the name and the job of the citizen.
+In each line you can see the sex, name, job, happiness and health of the citizen.
 
 <img src="images/citizens.png" alt="Citizens Tab" width="600"/>
 
@@ -137,7 +137,15 @@ The stats tab show statistics of the colony.
 
 ## Settings
 
-#ToDo Finish settings tab before documentation
+The settings tab allows you to change the settings of the program.
+These settings are available:
+- **Filter Requests**: If enabled, only the allowed requests are shown in the **All** group in the **Requests** tab.
+- **Builder Requests**: If enabled, the requests of the builders are shown in the **All** group in the **Requests** tab.
+- **WIFI**: If enabled, the program will use the wifi functionality. This is not yet implemented.
+- **Debug Mode**: If enabled, the program will run the logging in debug mode. This will show all debug messages in the log file and create a big log file. Use with caution.
+- **One Call**: If enabled, the program will only send one request to the attached ME/RS system. This will not show if an item is currently crafting.
+
+There is also a button to save the current settings.
 
 <img src="images/settings.png" alt="Settings Tab" width="600"/>
 
@@ -192,7 +200,7 @@ The configuration file is divided into four main sections:
 The **Root** section contains general settings for the program:
 
 - **`version`**: The program's version. Used to verify if the configuration file is up to date. **Do not modify this value manually.**
-- **`updateInterval`**: The interval (in seconds) for program updates. Default: `5`. #ToDo Check minimum advised value
+- **`updateInterval`**: The interval (in seconds) for program updates. Default: `5`.
 - **`forceHeadless`**: If `true`, the program runs in headless mode (no graphical interface). Default: `false`.
 - **`oneCall`**: If `true`, the program will only send one request to the attached ME/RS system. This will not show if an item is currently crafting. Default: `false`.
 - **`testPerformance`**: If `true`, the program runs in performance test mode. Default: `false`.
