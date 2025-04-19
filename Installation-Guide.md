@@ -74,6 +74,7 @@ When manually installing you need to download these files:
 * `src/widgets.lua`
 * `src/function.lua`
 * `src/validation.lua`
+* `src/types.lua`
 
 To run, just reboot the computer or run `startup.lua`.
 
