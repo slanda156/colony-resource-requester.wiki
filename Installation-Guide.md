@@ -26,7 +26,7 @@ The only placement requirements are:
 * The Colony Integrator must be inside a colony (If not, there will be an ERROR)
 * The Monitor must at least be 3x2 (I recommend only going for 3x3)
 
-Everything else can be either placed directly beside the computer or connected with a modem and cable.
+Everything else can be either placed directly beside the computer or connected with a wired modem and network cable.
 
 The vanilla chest can be connected from the bottom with the modem.
 
